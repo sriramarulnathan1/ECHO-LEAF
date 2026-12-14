@@ -8,7 +8,7 @@ By combining Sentinel-1 Synthetic Aperture Radar (SAR) and Sentinel-2 optical sa
 
 ## 🚀 Live Demo
 
-- **Website:** https://echo-leaf.vercel.app/
+- **Website:** [https://echo-leaf.vercel.app/](https://echoleaff.netlify.app/)
 - **GitHub Repository:** https://github.com/sriramarulnathan1/ECHO-LEAF
 
 ## ✨ Key Features
