@@ -1,0 +1,20 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[[redirects]]
+  from = "/api/forests"
+  to = "/api/forests.json"
+  status = 200
+
+[[redirects]]
+  from = "/api/results"
+  to = "/api/results.json"
+  status = 200
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

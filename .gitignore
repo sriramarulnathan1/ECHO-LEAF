@@ -6,3 +6,8 @@ dist/
 .env.local
 .env.*.local
 *.log
+__pycache__/
+*.pyc
+.opencode/
+FORBIT/data/
+FORBIT/results/checkpoints/
