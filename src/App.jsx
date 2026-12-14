@@ -7,16 +7,23 @@ import { supabase } from './lib/supabase.js';
 
 const currentPath = () => window.location.pathname.replace(/\/$/, '') || '/';
 const isAccountPath = (path) => path === '/login' || path === '/signup';
+const isForbitPath = (path) => path === '/forbit' || path.startsWith('/forbit/');
 
 export default function App() {
   const [path, setPath] = useState(currentPath);
-  const [showAscend, setShowAscend] = useState(path !== '/hero-38' && !isAccountPath(path));
+  const [showAscend, setShowAscend] = useState(path !== '/hero-38' && !isAccountPath(path) && !isForbitPath(path));
   const [showHero, setShowHero] = useState(path === '/hero-38');
   const [accountPath, setAccountPath] = useState(isAccountPath(path) ? path : '');
   const [transition, setTransition] = useState('');
   const [authUser, setAuthUser] = useState(null);
   const heroVisibleRef = useRef(showHero);
   heroVisibleRef.current = showHero;
+
+  useEffect(() => {
+    if (isForbitPath(path)) {
+      window.location.replace('/forbit/index.html');
+    }
+  }, [path]);
 
   useEffect(() => {
     const onPopState = () => {

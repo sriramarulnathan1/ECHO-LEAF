@@ -86,6 +86,7 @@ export default function AscendPage({ onOpenOrigin, authUser, onSignOut }) {
           dotSize={24}
           hover={{ reach: 28, lift: 48, damping: 58 }}
           rotation={narrowScreen ? 0 : 90}
+          pointerLocal={false}
           style={{
             position: 'absolute',
             left: '50%',
